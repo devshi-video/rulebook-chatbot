@@ -1,0 +1,10 @@
+{
+  "name": "Rule Book Chatbot",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install --user -r requirements.txt",
+  "postAttachCommand": "python -m streamlit run app.py --server.headless true --server.port 8501 --server.enableCORS false --server.enableXsrfProtection false",
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": { "label": "Rule Book Chatbot", "onAutoForward": "openPreview" }
+  }
+}

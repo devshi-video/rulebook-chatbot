@@ -1,0 +1,21 @@
+id,question,must_contain,page
+1,Attendance कितनी चाहिए?,75 percent,12
+2,What is the minimum attendance to sit in the exam?,75 percent,12
+3,What happens if my attendance is below 65 percent?,repeat the subject,12
+4,Hostel में रात को कितने बजे तक वापस आना है?,9:30 pm,7
+5,How many books can I borrow from the library?,4 books,5
+6,Library की late fine कितनी है?,Rs 5 per day,5
+7,What is the late fee if I pay semester fees after the last date?,Rs 100 per day,3
+8,Can I get my money back if I leave in the first week?,80 percent,3
+9,I lost my ID card. What should I do?,Rs 250,4
+10,Exam में phone ले जा सकते हैं?,banned in the exam hall,13
+11,Passing marks कितने हैं?,40 percent,13
+12,What is the fee for rechecking an answer sheet?,Rs 500,13
+13,What CGPA is needed for campus placement?,6.5,14
+14,Internship कितने weeks की करनी है?,6 weeks,14
+15,Can I use an iron in my hostel room?,not allowed in hostel rooms,7
+16,When do college buses leave?,4:30 pm,10
+17,Bimar hone par leave ke liye kya dena hoga?,doctor's certificate,11
+18,What is the punishment for ragging?,suspended,8
+19,Does the college give a free laptop?,NOT_IN_PDF,
+20,Who is the prime minister of India?,NOT_IN_PDF,

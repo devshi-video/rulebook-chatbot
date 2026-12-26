@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#0E7490"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+maxUploadSize = 50
